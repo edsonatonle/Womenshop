@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane fx:id="mainPane"
+            prefHeight="700.0"
+            prefWidth="1000.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.womenshop.controller.ProductController">
+
+    <top>
+        <VBox styleClass="header-box" alignment="CENTER_LEFT" prefHeight="50.0">
+            <Text text="💰 Gestion de Stock &amp; Financière" styleClass="header-title"/>
+            <padding>
+                <Insets left="20" />
+            </padding>
+        </VBox>
+    </top>
+
+    <left>
+        <VBox fx:id="sidebar"
+              styleClass="sidebar"
+              alignment="TOP_CENTER"
+              prefWidth="250.0"
+              spacing="15">
+
+            <padding>
+                <Insets top="20" right="10" bottom="20" left="10"/>
+            </padding>
+
+            <Label text="📈 Statistiques Financières" styleClass="sidebar-title"/>
+
+            <VBox styleClass="financial-card">
+                <Text text="Capital Initial" styleClass="financial-label"/>
+                <Label fx:id="initialCapitalLabel" text="0.00 €" styleClass="financial-value"/>
+            </VBox>
+
+            <VBox styleClass="financial-card">
+                <Text text="Capital ACTUEL" styleClass="financial-label"/>
+                <Label fx:id="capitalLabel" text="0.00 €" styleClass="financial-value-primary"/>
+            </VBox>
+
+            <VBox styleClass="financial-card">
+                <Text text="Total Revenus" styleClass="financial-label"/>
+                <Label fx:id="incomesLabel" text="0.00 €" styleClass="financial-value-positive"/>
+            </VBox>
+
+            <VBox styleClass="financial-card">
+                <Text text="Total Coûts Achat" styleClass="financial-label"/>
+                <Label fx:id="costsLabel" text="0.00 €" styleClass="financial-value-negative"/>
+            </VBox>
+
+            <Separator/>
+
+            <Button text="🏠 Tableau de Bord" styleClass="nav-button-active" maxWidth="Infinity"/>
+            <Button fx:id="addProductButton"
+                    text="➕ Ajouter un Produit"
+                    styleClass="nav-button"
+                    maxWidth="Infinity"
+                    onAction="#handleAddProductAction"/>
+
+        </VBox>
+    </left>
+
+    <center>
+        <VBox styleClass="content-area" spacing="15">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <HBox spacing="10" alignment="CENTER_LEFT" styleClass="filter-bar">
+                <Text text="Filtre Catégorie :"/>
+                <ComboBox fx:id="categoryFilter" promptText="Toutes les catégories" prefWidth="150"/>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Text text="Trier par Prix :"/>
+                <ComboBox fx:id="sortOrder" promptText="Ordre" prefWidth="120"/>
+            </HBox>
+
+            <TableView fx:id="productTable" VBox.vgrow="ALWAYS" styleClass="product-table"/>
+
+            <HBox spacing="10" alignment="CENTER_RIGHT">
+                <Button fx:id="sellButton" text="Vendre" styleClass="action-button-primary"/>
+                <Button fx:id="purchaseButton" text="Acheter" styleClass="action-button-secondary"/>
+                <Button fx:id="modifyButton" text="Modifier" styleClass="action-button-edit"/>
+                <Button fx:id="deleteButton" text="Supprimer" styleClass="action-button-danger"/>
+                <Button fx:id="discountButton" text="Appliquer/Stopper Réduction" styleClass="action-button-discount"/>
+            </HBox>
+        </VBox>
+    </center>
+
+</BorderPane>

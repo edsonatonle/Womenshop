@@ -1,0 +1,179 @@
+/* --- Couleurs Palettes --- */
+.root {
+    /* Couleurs primaires */
+    -primary-color: #e0218a;
+    -secondary-color: #F8EAEA;
+    -background-color: #fff;
+    -sidebar-color: #F8EAEA;
+
+    /* Couleurs d'état/action */
+    -success-color: #006400;
+    -danger-color: #FF69B4;
+    -edit-color: #FF69B4;
+    -discount-color: #FF69B4;
+
+    /* Couleurs de texte */
+    -text-light: #f8f9fa;
+    -text-dark: #212529;
+}
+
+/* --- TOP (Header) --- */
+.header-box {
+    -fx-background-color: #fbc5c5;
+    -fx-border-color: #e9ecef;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.header-title {
+    -fx-font-size: 1.5em;
+    -fx-font-weight: bold;
+    -fx-fill: -primary-color;
+}
+
+/* --- LEFT (Sidebar/Navigation & Statistiques) --- */
+.sidebar {
+    -fx-background-color: -sidebar-color;
+}
+
+.sidebar-title {
+    -fx-font-size: 1.5em;
+    -fx-font-weight: bold;
+    -fx-text-fill: -primary-color;
+    -fx-padding: 0 0 0 0;
+}
+
+/* Financial Cards */
+.financial-card {
+    -fx-background-color: #fbc5c5;
+    -fx-padding: 10;
+    -fx-spacing: 5;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-pref-width: 230;
+}
+
+.financial-label {
+    -fx-fill: #000;
+    -fx-font-size: 1em;
+    -fx-font-weight: 800;
+}
+
+.financial-value {
+    -fx-font-size: 1.2em;
+    -fx-text-fill: black;
+}
+
+.financial-value-primary {
+    -fx-font-size: 1.2em;
+    -fx-text-fill: -primary-color;
+}
+
+.financial-value-positive {
+    -fx-font-size: 1.2em;
+    -fx-text-fill: -success-color;
+}
+
+.financial-value-negative {
+    -fx-font-size: 1.2em;
+    -fx-text-fill: #C21807;
+}
+
+/* Navigation Buttons */
+.nav-button, .nav-button-active {
+    -fx-background-color: transparent;
+    -fx-text-fill: -text-light;
+    -fx-font-size: 1.0em;
+    -fx-alignment: CENTER_LEFT;
+    -fx-cursor: hand;
+    -fx-padding: 10 15 10 15;
+}
+
+.nav-button-active {
+    -fx-background-color: -primary-color;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+}
+
+/* --- CENTER (Content) --- */
+.content-area {
+    -fx-background-color: -background-color;
+}
+
+.filter-bar {
+    -fx-padding: 10;
+    -fx-background-color: -sidebar-color;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-border-color: #dee2e6;
+    -fx-border-width: 1px;
+}
+
+.filter-bar Text {
+    -fx-fill: -text-dark;
+    -fx-font-weight: bold;
+}
+
+/* TableView */
+.product-table {
+    -fx-base: -text-light;
+    -fx-control-inner-background: -text-light;
+    -fx-border-color: #dee2e6;
+    -fx-border-width: 1px;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+}
+
+/* NOUVELLE RÈGLE POUR L'EN-TÊTE DU TABLEAU (Visibilité accrue) */
+.product-table .column-header-background {
+    /* Fond gris clair pour un meilleur contraste avec le texte foncé */
+    -fx-background-color: #dee2e6;
+    -fx-padding: 10px 0;
+}
+
+.product-table .column-header .label {
+    /* Texte foncé pour le rendre lisible sur le fond clair */
+    -fx-text-fill: -text-dark;
+    -fx-font-weight: bold;
+}
+/* FIN DES MODIFICATIONS POUR L'EN-TÊTE */
+
+/* --- Action Buttons --- */
+.action-button-primary {
+    -fx-background-color: -edit-color;
+    -fx-text-fill: black;
+    -fx-padding: 10 20;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.action-button-secondary {
+    -fx-background-color: -secondary-color;
+    -fx-text-fill: black;
+    -fx-padding: 10 20;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.action-button-edit {
+    -fx-background-color: -edit-color;
+    -fx-text-fill: black;
+    -fx-padding: 10 20;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.action-button-danger {
+    -fx-background-color: -danger-color;
+    -fx-text-fill: black;
+    -fx-padding: 10 20;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.action-button-discount {
+    -fx-background-color: -discount-color;
+    -fx-text-fill: black;
+    -fx-padding: 10 20;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
